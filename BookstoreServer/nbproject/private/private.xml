@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group name="ProSoftSeminarski">
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/SOLogin.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/Customer/SOUpdateCustomer.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/Receipt/SOGetAllReceipts.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/Receipt/SOUpdateReceipt.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/forms/FrmServer.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/Receipt/SODeleteReceipt.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/Receipt/SOInsertReceipt.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/system_operations/AbstractSystemOperation.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/main/BookstoreServer.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/config/server.properties</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/database/DatabaseBroker.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/config/db.properties</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/controller/Controller.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/threads/ClientHandler.java</file>
+            <file>file:/C:/Users/Milan/Documents/NetBeansProjects/ProSoftSeminarski/BookstoreServer/src/threads/ServerThread.java</file>
+        </group>
+    </open-files>
+</project-private>
